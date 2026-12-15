@@ -1,0 +1,9 @@
+*.o
+.DS_Store
+Thumbs.db
+
+# Programs built by compile.sh
+treasure_manager
+treasure_hub
+treasure_monitor
+score_calculator
